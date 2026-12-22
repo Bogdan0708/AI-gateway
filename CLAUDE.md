@@ -16,7 +16,7 @@ Standard npm scripts are in `package.json`. Run a single test with:
 npx vitest run src/__tests__/smoke.test.ts
 ```
 
-CI runs: type-check (`npx tsc --noEmit`) → lint → test → audit (`--audit-level=high`, blocking) → deployment safety tests (`python3 -m unittest discover -s tests-deploy -v`) → build.
+CI runs: type-check (`npx tsc --noEmit`) → lint → test → audit (`--omit=dev --audit-level=high`, blocking) → deployment safety tests (`python3 -m unittest discover -s tests-deploy -v`) → build.
 
 ## Architecture
 
